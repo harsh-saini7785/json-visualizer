@@ -1,0 +1,33 @@
+.json-node {
+  position: relative;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  min-width: 100px;
+}
+
+.json-node.highlighted {
+  box-shadow: 0 0 12px 2px rgba(255, 152, 0, 0.8);
+}
+
+.json-node.object {
+  background-color: #1976d2;
+}
+
+.json-node.array {
+  background-color: #9c27b0;
+}
+
+.json-node.primitive {
+  background-color: #43a047;
+}
+
+.json-node.highlight {
+  background-color: #ff9800;
+}
